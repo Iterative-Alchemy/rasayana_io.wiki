@@ -72,3 +72,13 @@ https://www.nft-maker.io/
 Also, don't forget about the ground already broken with the Buffy Bot team.
 
 With regard to the option of using PlayerMint PMX, as a consumer of the PMX token for the Rasayana ecosystem, it would be wise to consider ways that it can be created or mine internally. While this may not be possible or practical directly, perhaps an option to run a PMX node may help solve issues of securing the PMX blockchain or side chain while at the same time acting as a source faucet for PMX in the Rasayana marketplace? Further discussion is warranted.
+
+**Deck stat tools**
+
+analysis tools built into the initial toolset that players will later be able to use to analyze their decks and leaderboards with success of matches. This will help motivate people to buy more cards to get the ones they want.
+
+**Future project - Music Videos**
+Future project - smart contracts and embedded animations for music videos.
+Given this example, note the animation embedded into this video. https://www.youtube.com/watch?v=1LH5JcJtV94
+
+Now, consider unlocking this extra animation with a smart contract that proves ownership. Everybody could copy and play the music like they do now. In the end, you want as many people to hear it as possible, but only those who have paid for it unlock the extra capabilities such as embedded animations that really make it pop.
