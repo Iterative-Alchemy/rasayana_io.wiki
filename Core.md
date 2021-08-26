@@ -81,4 +81,67 @@ There is merit in having each card be simple and self-contained, even if it deal
 Each meme can have up to five variations (one for each of the five elements). For example, HODL dog in Hell (Fire), Hodo (Game of Thrones meme) for Earth, Dutch boy sticking finger in dam for water, maybe weather channel crisis actor for wind
 https://rare.us/rare-news/caught-on-video/weather-channel-reporter-fake-news/
 
+**Rasayana Sandbox mode**
+
+Basically, playable sandbox world based on the world and characters in the card game.
+
+Deep Dive Fortnite for mechanics and concept sketching around sandbox mode.
+
+https://www.epicgames.com/fortnite/en-US/home
+
+**Rasayana Story Mode**
+
+It will be some time before the supporting core tech and graphical assets are well enough developed to do justice to an Arena-style card game. Why not create a lightweight story mode, introducing the cards one by one while telling the story of the cryptocurrency world? There are many browser-based games where you click on a trail of dots in a main map and enter a mini-game applet. Godot and Unity are two logical candidates for building on this idea, but the choice of applications now will have significant impact on future game modes once there is a large sunk cost in development.
+
+As beautiful as the Unreal Engine graphics are, the ease of use of tools for Godot and Unity and the size and breadth of the illustrator and simple tools community is much larger if you are willing to go with illustrations instead of building all of your assets in high def 3D. I think this will really cut down on development time overall and lead to faster shipping of the MVP.
+
+How about unlocking each dot along the storyline with a purchase of an elemental key? This way, the initial graphic are consistent as the keys would then later be used to unlock future cards as more tools and assets are developed. You could even have them unlock over time and the time stretching longer and longer as the player advances along the path. This would be intended to provide a little incentive to support the project by buying keys the regular way to unlock the next level, but at the same time allow for people to still unlock levels over time if they are active enough in the system. This also opens the door to competition and cooperation between members of the community as they all claw their way to the top of the mountain within the storyline.
+
+Given Stephen Wolfram's presentation about live minting on the Cardano blockchain, let us consider live minting the elements of the story of crypto/cardano/etc. into unique NFTs.
+
+https://youtu.be/pMfrRFNCKhE?t=3984
+
+**Battle Royale (Arena) Mode**
+
+This wouldn't be available in the beginning, but eventually we would want to be able to assemble a group of heroes that fight it out with other people's stacks in a Battle Royale format, just like the dozens of side scroll Python or JavaScript browser games already out there.
+
+The difference being that you are fighting with custom decks of your own custom-built NFT heroes that you have. You would pay to play in the tournament. People would bet on the match, and there would be prizes for the winners and for those who picked the winners. Meanwhile, If your hero is killed, you would have to pay to resurrect them.
+
+With leaderboards and eSport format, there would be a large community built around them eventually.
+
+There could even be decks that fight each other. PIVX decks that fight Cardano decks that fight ETH decks, etc.
+
+**Concept Epic**
+
+This Epic includes all the initial Issues until the Conception phase is complete, or until specific issues are moved to other appropriate Epics.
+
+The tools used by the devs to analyze the deck library should get polished enough to be useable by people that will min/max on the consumer side. There are many very good examples out there from MTGA.
+
+Supporting Twitch streamers and YouTube content creators from the beginning is a good way for it to go wide and quickly.
+
+The limited edition concept cards should typically revolve around a theme. That is, earth, fire, air, water, aether. In this way, you can build all the assets around one element at a time and get a variety of shots done reusing the same assets in different poses and positions.
+
+For simplicity, one funding account should pay out all expenses including those to devs and content contributes as well as contests and promotions. It would in turn keep a running minimum balance supplied periodically by the various income sources.
+
+The funding model should be fleshed out and iterated on extensively before putting it into practice. Especially if it involves smart contract policy statements and coding.
+
+How useful would it be to include the papers, code snippets, repo clones, and background reference documents for each of the modules that you build? Is the juice worth the squeeze for references to perhaps communicate better what you are trying to do? Would it help you yourself to define, clarify, and focus on the scope that you are working within?
+
+At a minimum, the code should be well formatted, well documented, and well organized. It should eventually be able to stand up to vigorous verification, and be built with that in mind front the beginning.
+
+@wdmason
+wdmason
+on Jul 21
+Maintainer
+Author
+Pros would include being able to adopt industry best practices and gain legitimacy through best practices. Document as you go. There are formal verification tools such as Isabel, but that may be out of scope for this project. Either way, preplanning the scope of the formula or module and carefully documenting it should help keeping track as you go and in bringing other developers up to speed as they review the code down the road.
+
+It might be useful to explore other successful GitHub projects and learn from their structure, organization, and workflow.
+
+Visual Studio Code has a monthly update cadence, with smaller updates in between to address any issues that may have come up with the major updates. Is there value in considering major updates on maybe the 21st of every month starting August 21st, 2021? (hint: the answer is "yes").
+
+Headless Master controls the decks in the game. Player choices are "suggestions". Cards that affect the other player are really just happening to 'his other half'. Thus, all cards are properly loaded and executed. Permission issue solved.
+
+Draw essence from elements instead of tapping mana to avoid infringement on Wizard patents. Also, clean up all discussions and documents to utilize the mechanics that you need for richly textured game play without using terms that have already essentially been reserved.
+
 
