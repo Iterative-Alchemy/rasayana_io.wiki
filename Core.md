@@ -144,4 +144,47 @@ Headless Master controls the decks in the game. Player choices are "suggestions"
 
 Draw essence from elements instead of tapping mana to avoid infringement on Wizard patents. Also, clean up all discussions and documents to utilize the mechanics that you need for richly textured game play without using terms that have already essentially been reserved.
 
+**Sci Fi theme > Fantasy?**
+I would think that a Sci FI theme would work better for a technology topic than a fantasy theme. This opens the world of gadgets and weapons, but that doesn't have to be a dominating feature. Know and respect the laws of physics so that, when you break them, you do so in a way that makes sense.
+
+**The Elements**
+The five elements are given as earth, water, fire, air, and ether (akash).
+
+Consider the following:
+
+https://isha.sadhguru.org/us/en/wisdom/video/the-5-elements-of-existence-explained
+
+The heroes have weapons and shields. The shield cards will have one of the five elements which enhances some traits. Perhaps Earth 12% = Health? Fire = Vitality? Water 70% = ?. Air = Stamina? Ether = Mana (feed special ability)?
+
+So the shields boost one stat. The background tiles also boost stats in that they could be water, earth, fire, air, space environments. The halos would also enhance some things in particular ways. Pets. Pedestals. Amulets. Capes. Etc.
+
+These all interact for boosts in certain attributes. Rare background tiles, for example, might contain earth and water both. Air and Ether. Fire and Ether. Etc. Super Rare would have three elements. All the way up to some Unique cards that have all five elements.
+
+The shields could possibly have up to three elements. There could be bonus cards that increase the number of slots in your shield. Maybe something that does the same for the amulet.
+
+The rarity of the elements could logically correspond to the percentages of each element in the body according to the above reference.
+
+For interest, naming the elements according to Indian terminology would be an interesting way to tie that into the elements. Such as Akasha referring to the Ether element as per above link.
+
+Backgrounds: 1 to 5 Elements
+Shield : (left hand)1 to 3 Elements
+Amulet: (neck slot) Special Abilities
+Halo: (head slot) (colors of the rainbow)
+Weapon: (right hand) attributes based on class of weapon
+Cape (back slot): mobility bonus within a certain element
+Pedestal: ???
+Pet: ???
+
+It makes sense to use five of the seven colors of the rainbow to make up the elements. This leaves white and black free to be used in other ways. Such as white for artifacts. Earth = Green. Water = Blue. Fire = Red. Air = White. Energy = Violet. Artifacts/Enchantments = Yellow.
+
+It may also make sense to have each card be fixed and let the gameplay layer effects together. Having too many stats layered onto the cards seems unnecessary complex and may also clog up the handling of the assets down the road.
+
+**Dark Elements**
+Think governments, regulators, corporations, trolls, etc. Things that suck the life out of you to conquer you. Taxes would reduce the power of your elements by a certain percentage. Regulations would block certain elemental effects. Trolls hurt reputation. Corporations suck vitality, etc. There can be dark heroes that mimic certain notorious figures in the cryptocurrency lore.
+Don't forget Bitconnect and Carlos https://www.youtube.com/watch?v=lCcwn6bGUtU
+Think of damage, slow, bind, banish, and all manner of nasty things done in the name of greed, avarice, jealousy, lust, all the deadly sins and more.
+
+**Laws of Physic**
+Gravity, pressure, temperature, magnetism, etc.
+
 
