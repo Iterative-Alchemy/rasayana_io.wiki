@@ -187,4 +187,86 @@ Think of damage, slow, bind, banish, and all manner of nasty things done in the 
 **Laws of Physic**
 Gravity, pressure, temperature, magnetism, etc.
 
+**Code of Conduct**
+Discuss elements that would necessarily go into a code of conduct for participation in this repository.
+
+**Five Stage Storytelling NFTs**
+I think there is a strong argument for the NFTs to evolve in three to five stages and tell stories along the way. This discussion bears some relation to the Rasayana Story Mode discussion also in play.
+
+Instead of costing 'mana' it could cost ADA to play a card. Or both? You would pledge a certain amount of ADA to play a match, and it would consume Lovelace to play certain cards from your hand. Still random draw from the deck, but then the heroes that you use could get paid at the end of the match, and the winner takes the spoils minus a small fee to cover the cost of running the match.
+
+While the match is going on, the Lovelace cost is being calculated and stored locally or off-chain or whatever. It's only at the beginning of the match where you do a smart contract transaction to play that match, and then at the end to settle up.
+
+You can still have element cards that boost your stats while they lay out on the table, but in this way the winner gets paid, the heroes get paid, the developers get paid, and the sysop gets paid. Win-win-win.... win-win.
+
+Even better if we use gems internally instead of Lovelace and therefore avoid too many microtransactions on the chain.
+
+Artists, creators, contributors, heroes, and developers would get paid proportionally according to how much the card costs to play and how often it gets used. In particular, the heroes who are alive would be contacted for preferences of pets and special abilities. Charles Hoskinson - falcon. Lex Fridman - hedgehog. Joe Rogan - raging monkey?, etc. Any number of influencers. Sadguru, Satoshi Nakamoto, Gary Vaynerchek, Bret Weinstein, Nikola Tesla, Ghengis Khan, Dan Carlan, Neil DeGrasse Tyson, Jocko Willink, Eddie Murphy, etc. Obviously, these are different hero packs, and we have to start with cryptocurrency-related ones, but the world is full of heroes living and dead. Some we would use their likeness but not their name specifically. Such as Mystic, Russian Professor, Orator, Warrior, Mage, Paladin, Historian, Librarian, Archeologist, Archivist, etc.
+
+It is important to consider the implications of which direction we go in with the core. Our choice has been to use the five elements rather than 'magic'. We should very strictly adhere to this and use only real-world observable phenomena that people can relate to in their daily lives. Everything should make sense and fall within the realm of lived-experience.
+
+Here is where it is appropriate and encouraged to use caricatures of real-live contemporary heroes or heroes from the past. Not by name, of course, but with certain specific characteristics pulled out for that particular effect.
+
+CRAFTING
+
+See MTG Arena crafting mechanic.
+
+Consider using a similar mechanic as iterated in this application rather than the complicated system we were thinking of before.
+There is merit in having each card be simple and self-contained, even if it deals with more than one element. Then the combos happen dynamically by experienced players building their deck and playing strategically. In this way, early issue NFTs can be 'crafted' into the new system whenever it upgrades while still retaining its original collector value. In other words, the crafting system can generate a new card compatible with the current system without destroying
+
+There is a serious financial matter that has to be considered with regard to the functionality of the marketplace. What problems do we bear in creating an environment where people can buy gems in cash and sell them into ADA? Where do we get the ADA to fill those trades? What regulatory issues are we tripping over when the application goes parabolic? Taxes? If we use XSolla, what would we be setting ourselves up for? Would we ever consider selling gems back into cash?
+
+Each meme can have up to five variations (one for each of the five elements). For example, HODL dog in Hell (Fire), Hodo (Game of Thrones meme) for Earth, Dutch boy sticking finger in dam for water, maybe weather channel crisis actor for wind
+https://rare.us/rare-news/caught-on-video/weather-channel-reporter-fake-news/
+
+With regard to the essence (land) cards, you can build those environments in GoDot and have the levels arranged in such a way that you can easily store assets of each element and blend the borders.
+
+Significant numbers revolve around 2^n, such as the initial Limited Edition of 512 (1024?) and the max deck size of 64, etc.
+
+Basic geometric shapes would be featured within the assets. This includes two, three, and more dimensional. Such as the three-phase cards stepping into the 4th dimension of time to be in effect over three successive turns.
+
+The Elements will have icons and watermarks to help identify and differentiate at different resolutions. These should be built up from geometric primitives with a consistent design language that clearly ties them together in some fundamental way. The icon/logo for rasayana (a stylized flowing river of essence) should also be made in this manner. Think Morgan Creek.
+
+https://en.wikipedia.org/wiki/Morgan_Creek_Entertainment
+
+As you can see, this creek can easily be stylized to suggest an 'R' with Rasayana above and/or below. The five elements would also be represented here, and this would constitute the pattern of the back of the cards. Differentiating the backs for different booster packs is a possibility, but it makes sense to start with this core.
+
+For example, using the logo for the projects such as Cardano/PIVX/ETH/etc. The Isha Foundation logo (or stylized Adiyogi) would fit nicely into this schema for the Guru booster pack, and we already know we have permission to promote and propagate the principles of the Isha Foundation and Sadguru. That is a standing instruction, so long as it is respected.
+
+The heroes can be called avatars or Avatars.
+
+Game modes and revenue generation. In addition to selling packs, there has to be a way to generate revenue in an ongoing basis. Entry fees for tiers and game modes might be one way to do this.
+Win or lose, you gain experience? Maybe just gain it when you win? Gain more when you win? Experience would just be a way to measure how much you've played. The leaderboard would be more about how many games you've won.
+
+If you divide by seasons, you can charge an entry fee for each season that brings in fresh $ADA into the system. You then offer unlocks for something that is really hard to earn, but could be reached faster if you bought some of that unit (such as crystals, gems, prismatic gems, etc.).
+
+You would also be able to unlock these items by winning (harder, but you eventually get there). Reference the MTG: Arena store.
+The key is that you can buy or earn gems, but you can only ever spend them. You can't extract them from your inventory and use them elsewhere (this saves some very complicated issues).
+
+The gold and gems you earn remain captured in the system (I'm not sure how, but I'm fairly certain this avoids certain regulatory issues with handling market tradeable tokens of value) and are used for the microtransactions within. (yes, including vanity items and skins).
+
+Author
+With regard to the essence (land) cards, you can build those environments in GoDot and have the levels arranged in such a way that you can easily store assets of each element and blend the borders.
+
+When it comes to creating incentives for people to keep playing and keep spending into the system, certainly rewarding success in the different elements is a natural way to accomplish this. The addition of being able to make money reselling cards and NFTs has to also be a part of the story.
+
+Consider a subscription option that would ensure consistent and continued support. This would open the door for giving out keys for that subscription as well. One month, three months. Some interval of time to get used to the benefits of the subscription vs Free play options. All of this can tie into the Xsolla platform offering as well.
+
+Look into getting coordination with Draftsim. Maybe they won't have anything to do with you, but maybe they will be willing to have a long and mutually beneficial relationship in this new crypto thing.
+
+**RIP**
+Rasayana Improvement Proposal (RIP) system for feedback and formal updates to the functionality of the application suite.
+
+Set up a formal Improvement Proposal System. To the point where people can make meaningful contributions to the game play and cards that can be actually tied to a system of payouts through future smart contracts.
+
+It would be tied to a voting system and governance. We want people to truly be invested in the project and actually receive compensation for the work they do to make it better. This would go for all contributors, including myself. No prima donas here. No having the project die when I'm gone.
+
+Rasayana Improvement Proposal (RIP) system for feedback and formal updates to the functionality of the application suite.
+
+**Dialog wheel**
+Dialog wheel taunts, compliments, etc. Randomly chosen dialog from a larger pool chosen by quick dialog wheel.
+
+**Multi-turn Phase Cards**
+Three turns. Three phases. Each turn, the card does one effect. (See MTG:A).
+
 
