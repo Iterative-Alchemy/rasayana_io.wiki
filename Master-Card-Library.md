@@ -59,5 +59,32 @@ Hero card. Wind or Space (probably Wind) with special ability.
 
 This could be a three phase card with the first phase being +3/3 to all active creatures, second phase being +3 to health, and third phase being draw a card.
 
+**Charles Hoskinson hero**
+
+Ukata and eagle intact.
+
+The Rat King. With a buffalo hide cloak over a ukata.
+
+**The White Rabbit**
+Follow the White Rabbit.
+
+**"Hey, Hey, Hey!"**
+"Hey, Hey, Hey!"
+
+Carlos Matos deserves to have his own hero card within the dark elemental mythology.
+
+**Homey don't play dat**
+I don't think so. Homey don't play dat.
+
+**Lost At Sea**
+Water, wind, and possibly energy (space). Wipes the opponent's cards off the board.
+
+**Underwear Gnome Business Plan**
+Phase two actually does absolutely nothing. Maybe even tapping all cards on both sides for one turn. This really gets the point across that there is no plan phase two, (or that is where the meat is, but people don't think deeply enough about it) and you should stop and think about that.
+This particular card lends itself well to the story mode.
+
+**Hot Springs**
+Hot Springs - Fire + Water.
+
 
 
