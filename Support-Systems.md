@@ -139,3 +139,6 @@ Sound Designer is the title of the specific person we are looking for to acquire
 
 **Leaderboards**
 Deck-based leaderboards. This would allow others to analyze the success of decks and cards, which would encourage buying more booster packs to get a chance to pick up certain cards that have been proven in the leaderboards to be successful.
+
+**NFT-Maker Pro***
+This tool suite is set to become an effective solution for multiple support systems needs and bears further investigation. It is specifically being designed with whitelabel solutions in mind. (minting, marketplace, royalties, etc.)
