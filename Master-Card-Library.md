@@ -242,6 +242,9 @@ Zero attack. High defense.
 **Not Financial Advice**
 Stat modifier card. Something around inflated expectations.
 
+**Army of Spies**
+Stats to be discussed on permission to use.
+
 
 
 
