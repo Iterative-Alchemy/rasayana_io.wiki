@@ -248,5 +248,5 @@ Stats to be discussed on permission to use.
 **Founder's Coin**
 Build a founder's coin to kick off the funding of the project. Mint this in the Tokhun platform. Auction the coin. Give some coins to collaborators and influencers.
 
-
+**Clay Hands > Diamond Hands**
 
